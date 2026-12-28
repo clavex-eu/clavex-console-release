@@ -1,0 +1,10 @@
+name: Publication suspended
+on: workflow_dispatch
+permissions: {}
+jobs:
+  blocked:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          echo "::error::Protected main, independent reviewer, package isolation and a separate distribution approval required"
+          exit 1

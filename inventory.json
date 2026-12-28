@@ -1,0 +1,71 @@
+[
+  {
+    "bundle": "18d5879d9de5ff7dad9d669d4241930c27d7e351a6be947b635ef3952e37e188",
+    "sha256": "c918bdb3ece5b1339419f5e95a956217af443808238816ecb0e0e1cd342efb12",
+    "statement": "console-3.0.3.json",
+    "subjects": [
+      {
+        "digest": {
+          "sha256": "32fdc9beca1453082f6ea9c04302a4b15584b6f951c0d0335d5bae4a46eb5a73"
+        },
+        "name": "ghcr.io/clavex-eu/clavex-frontend:3.0.3"
+      },
+      {
+        "digest": {
+          "sha256": "4f4a0a18e133c0a8091529574ebd52b691b04006fb2662f76dd20168bb443f9c"
+        },
+        "name": "ghcr.io/clavex-eu/clavex-frontend:3.0.3#linux/amd64"
+      }
+    ]
+  },
+  {
+    "bundle": "184c773d1c0b3e5a3b5f8209d6588025c1f4f16fa75d0d138ab5666850c18879",
+    "sha256": "0e6654effc2eb130961eb85432c8259c8ef819bf3a09947901810ae2421bd861",
+    "statement": "console-3.1.1.json",
+    "subjects": [
+      {
+        "digest": {
+          "sha256": "aeb9d0b1d642f9db06d25b20470e29378c995e924cb004b57c1a42c80630db4d"
+        },
+        "name": "ghcr.io/clavex-eu/clavex-frontend:3.1.1"
+      },
+      {
+        "digest": {
+          "sha256": "6643798812bf151c779575cffc3a3cb26f96c7993500aa9ef30cc8678e7cc22a"
+        },
+        "name": "ghcr.io/clavex-eu/clavex-frontend:3.1.1#linux/amd64"
+      },
+      {
+        "digest": {
+          "sha256": "270cf5c95c21a18134e541a3635b2310d69e8339a5dca3fed636ba7a081ce48e"
+        },
+        "name": "ghcr.io/clavex-eu/clavex-frontend:3.1.1#linux/arm64"
+      }
+    ]
+  },
+  {
+    "bundle": "79086ca57fac93b0fd21e8bad1be5187545a86c5c0967221c310ae599af21612",
+    "sha256": "19a3c79b3fefedcceabf36c399bef17dd7ea0ed6301397bc0b255a5cd3573ea6",
+    "statement": "console-3.2.2.json",
+    "subjects": [
+      {
+        "digest": {
+          "sha256": "7270e9628273510aa105d417389c02f5f5758ca6641adc2f4fbcba41c5782474"
+        },
+        "name": "ghcr.io/clavex-eu/clavex-frontend:3.2.2"
+      },
+      {
+        "digest": {
+          "sha256": "697851163e6833968701b6435e3ec386b06c230ae0a29212d375634fe0607156"
+        },
+        "name": "ghcr.io/clavex-eu/clavex-frontend:3.2.2#linux/amd64"
+      },
+      {
+        "digest": {
+          "sha256": "344bac49e2cc13d24dbe93e9bb9b464613e1ca64b2e37c0b058de54f6177715a"
+        },
+        "name": "ghcr.io/clavex-eu/clavex-frontend:3.2.2#linux/arm64"
+      }
+    ]
+  }
+]
