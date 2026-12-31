@@ -1,0 +1,16 @@
+name: Independent environment review proof
+on:
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  review-only:
+    if: github.repository == 'clavex-eu/clavex-console-release' && github.ref == 'refs/heads/main' && github.run_attempt == 1
+    environment: console-oci
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - name: Record approval of the inert job
+        shell: bash
+        run: printf '%s\n' 'Independent environment review completed. No release action performed.'
